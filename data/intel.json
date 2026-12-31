@@ -1,0 +1,8 @@
+{
+ "domains": {
+  "sbi-kyc-update.example": "simulated phishing domain"
+ },
+ "ips": {
+  "203.0.113.45": "simulated brute-force source"
+ }
+}

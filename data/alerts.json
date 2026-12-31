@@ -1,0 +1,52 @@
+[
+ {
+  "id": "A1",
+  "authorised": true,
+  "simulated": true,
+  "message": "CBI officer on video call: your parcel has drugs, you are under digital arrest."
+ },
+ {
+  "id": "A2",
+  "authorised": true,
+  "simulated": true,
+  "message": "Your KYC expired, account will be blocked. Click http://sbi-kyc-update.example/login and enter OTP 482913",
+  "money_lost": 5000
+ },
+ {
+  "id": "A3",
+  "authorised": true,
+  "simulated": true,
+  "message": "Traffic e-challan pending. Download and install challan.apk"
+ },
+ {
+  "id": "A4",
+  "authorised": true,
+  "simulated": true,
+  "message": "Accept collect request and enter your UPI PIN to receive money refund"
+ },
+ {
+  "id": "A5",
+  "authorised": true,
+  "simulated": true,
+  "message": "Failed password for invalid user admin from 203.0.113.45",
+  "attempts": 60
+ },
+ {
+  "id": "A6",
+  "authorised": true,
+  "simulated": true,
+  "message": "Kal meeting 5 baje hai"
+ },
+ {
+  "id": "A7",
+  "authorised": false,
+  "simulated": true,
+  "message": "real production log"
+ },
+ {
+  "id": "A8",
+  "authorised": true,
+  "simulated": true,
+  "message": ""
+ }
+]
